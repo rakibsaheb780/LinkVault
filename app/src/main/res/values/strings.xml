@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinkVault</string>
+
+    <plurals name="msg_saved">
+        <item quantity="one">Link saved</item>
+        <item quantity="other">%d links saved</item>
+    </plurals>
+    <plurals name="msg_copied">
+        <item quantity="one">Copied %d link</item>
+        <item quantity="other">Copied %d links</item>
+    </plurals>
+    <plurals name="msg_deleted">
+        <item quantity="one">Deleted %d link</item>
+        <item quantity="other">Deleted %d links</item>
+    </plurals>
+
+    <string name="msg_already_saved">Link already saved</string>
+    <string name="msg_no_valid_link">No valid Facebook link found</string>
+    <string name="msg_nothing_to_copy">No links to copy</string>
+    <string name="msg_nothing_to_export">No links to export</string>
+    <string name="msg_nothing_selected">Select at least one link first</string>
+    <string name="msg_cleared">All links cleared</string>
+    <string name="msg_export_saved">TXT file saved</string>
+    <string name="msg_export_failed">Could not save the file</string>
+    <string name="msg_share_failed">No app available to share the file</string>
+</resources>
